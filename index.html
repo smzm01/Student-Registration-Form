@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="box">
+
+<h1>Student Registration Form</h1>
+
+<form id="registrationForm">
+
+<div class="field">
+<label for="fullName">Full Name</label>
+<input type="text" id="fullName">
+</div>
+
+<div class="field">
+<label for="email">Email</label>
+<input type="email" id="email">
+</div>
+
+<div class="field">
+<label for="age">Age</label>
+<input type="number" id="age">
+</div>
+
+<fieldset>
+<legend>Gender</legend>
+
+<label>
+<input type="radio" name="gender" value="Male">
+Male
+</label>
+
+<label>
+<input type="radio" name="gender" value="Female">
+Female
+</label>
+
+</fieldset>
+
+<div class="field">
+<label>Faculty</label>
+
+<select id="faculty">
+<option value="">Select Faculty</option>
+<option>BSc CSIT</option>
+<option>BCA</option>
+<option>BIM</option>
+<option>Engineering</option>
+</select>
+
+</div>
+
+<fieldset>
+
+<legend>Hobbies</legend>
+
+<label><input type="checkbox"> Reading</label>
+<label><input type="checkbox"> Sports</label>
+<label><input type="checkbox"> Music</label>
+<label><input type="checkbox"> Gaming</label>
+
+</fieldset>
+
+<input type="submit" value="Submit" class="submit-btn">
+
+</form>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

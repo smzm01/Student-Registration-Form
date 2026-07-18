@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Registration Successful</title>
+
+<style>
+
+body{
+
+background:#28a745;
+
+color:white;
+
+font-family:Arial;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+height:100vh;
+
+text-align:center;
+
+}
+
+.box{
+
+background:white;
+
+color:black;
+
+padding:40px;
+
+border-radius:10px;
+
+}
+
+a{
+
+display:inline-block;
+
+margin-top:20px;
+
+text-decoration:none;
+
+background:#28a745;
+
+color:white;
+
+padding:10px 20px;
+
+border-radius:5px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1 id="msg"></h1>
+
+<a href="index.html">Back to Form</a>
+
+</div>
+
+<script>
+
+let name=localStorage.getItem("studentName");
+
+document.getElementById("msg").innerHTML=
+"Thank You <br><br><b>"+name+"</b><br><br>Your Registration was Successful.";
+
+</script>
+
+</body>
+
+</html>
